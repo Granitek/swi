@@ -1,0 +1,15 @@
+/home/alan/solarwinds/swi/bin/Debug/net6.0/swi
+/home/alan/solarwinds/swi/bin/Debug/net6.0/swi.deps.json
+/home/alan/solarwinds/swi/bin/Debug/net6.0/swi.runtimeconfig.json
+/home/alan/solarwinds/swi/bin/Debug/net6.0/swi.dll
+/home/alan/solarwinds/swi/bin/Debug/net6.0/swi.pdb
+/home/alan/solarwinds/swi/obj/Debug/net6.0/swi.csproj.AssemblyReference.cache
+/home/alan/solarwinds/swi/obj/Debug/net6.0/swi.GeneratedMSBuildEditorConfig.editorconfig
+/home/alan/solarwinds/swi/obj/Debug/net6.0/swi.AssemblyInfoInputs.cache
+/home/alan/solarwinds/swi/obj/Debug/net6.0/swi.AssemblyInfo.cs
+/home/alan/solarwinds/swi/obj/Debug/net6.0/swi.csproj.CoreCompileInputs.cache
+/home/alan/solarwinds/swi/obj/Debug/net6.0/swi.dll
+/home/alan/solarwinds/swi/obj/Debug/net6.0/refint/swi.dll
+/home/alan/solarwinds/swi/obj/Debug/net6.0/swi.pdb
+/home/alan/solarwinds/swi/obj/Debug/net6.0/swi.genruntimeconfig.cache
+/home/alan/solarwinds/swi/obj/Debug/net6.0/ref/swi.dll
